@@ -50,6 +50,7 @@ Web agents are AI systems that can browse, interact with, and automate tasks on 
 
 ## Benchmarks
 
+- [ClawBench](https://claw-bench.com/) — Open-source browser-agent benchmark spanning everyday workflows on live websites with recorded interaction traces.
 - [WebArena](https://webarena.dev) — Realistic web environment benchmark for autonomous agents. 812 tasks across real websites. NeurIPS 2024.
 - [pantheon-webarena](https://github.com/pantheon-auto/pantheon-webarena) — Vendor-neutral benchmark harness. Run any agent against WebArena tasks with standardized metrics.
 - [VisualWebArena](https://jykoh.com/vwa) — Extension of WebArena focusing on visually grounded tasks. 910 tasks. ACL 2024.
